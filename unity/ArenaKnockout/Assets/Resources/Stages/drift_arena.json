@@ -1,0 +1,11 @@
+{
+  "id": "drift_arena",
+  "name": "Drift Arena",
+  "platforms": [
+    { "x": -7, "y": -1, "w": 14, "h": 1 },
+    { "x": -1.5, "y": 3, "w": 3, "h": 0.6 }
+  ],
+  "blast": { "left": -15, "right": 15, "bottom": -9, "top": 13 },
+  "spawns": [{ "x": -4, "y": 0 }, { "x": -1, "y": 0 }, { "x": 1, "y": 0 }, { "x": 4, "y": 0 }],
+  "visual_layers": [{ "x": -9, "y": -3, "w": 18, "h": 0.25, "z": -1 }]
+}

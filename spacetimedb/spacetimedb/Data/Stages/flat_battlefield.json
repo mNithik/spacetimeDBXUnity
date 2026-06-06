@@ -1,0 +1,8 @@
+{
+  "id": "flat_battlefield",
+  "name": "Flat Battlefield",
+  "platforms": [{ "x": -8, "y": -1, "w": 16, "h": 1 }],
+  "blast": { "left": -14, "right": 14, "bottom": -8, "top": 12 },
+  "spawns": [{ "x": -5, "y": 0 }, { "x": -1.5, "y": 0 }, { "x": 1.5, "y": 0 }, { "x": 5, "y": 0 }],
+  "visual_layers": [{ "x": -10, "y": -3, "w": 20, "h": 0.3, "z": -1 }]
+}

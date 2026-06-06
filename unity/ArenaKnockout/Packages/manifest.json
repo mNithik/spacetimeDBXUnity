@@ -1,0 +1,10 @@
+{
+  "dependencies": {
+    "com.clockworklabs.spacetimedbsdk": "https://github.com/clockworklabs/com.clockworklabs.spacetimedbsdk.git#release/latest",
+    "com.unity.ugui": "2.0.0",
+    "com.unity.modules.adaptiveperformance": "1.0.0",
+    "com.unity.modules.audio": "1.0.0",
+    "com.unity.modules.physics": "1.0.0",
+    "com.unity.modules.vectorgraphics": "1.0.0"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "ArenaKnockout.Editor",
+  "rootNamespace": "ArenaKnockout.Editor",
+  "references": [
+    "ArenaKnockout.Game",
+    "com.clockworklabs.spacetimedbsdk",
+    "Unity.TextMeshPro"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

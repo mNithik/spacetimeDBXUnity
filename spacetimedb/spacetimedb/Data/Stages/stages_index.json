@@ -1,0 +1,4 @@
+{
+  "order": ["flat_battlefield", "sky_platforms", "drift_arena"],
+  "default": "flat_battlefield"
+}
